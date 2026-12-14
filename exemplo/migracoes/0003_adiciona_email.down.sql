@@ -1,0 +1,3 @@
+BEGIN;
+ALTER TABLE usuarios DROP COLUMN email;
+COMMIT;

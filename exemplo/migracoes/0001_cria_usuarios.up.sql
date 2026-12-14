@@ -1,0 +1,7 @@
+BEGIN;
+CREATE TABLE IF NOT EXISTS usuarios (
+  id INTEGER PRIMARY KEY,
+  nome TEXT NOT NULL,
+  criado_em TEXT NOT NULL
+);
+COMMIT;

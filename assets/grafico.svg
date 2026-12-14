@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="320" viewBox="0 0 820 320" role="img" aria-label="Mapa da linha de migrações do ARA 414">
+<rect width="820" height="320" fill="#efe7d3"/>
+<rect x="0" y="0" width="820" height="54" fill="#1d3b2a"/>
+<text x="24" y="35" font-family="Georgia,serif" font-size="22" fill="#f4ecd8">ARA 414 — Trilho</text>
+<text x="796" y="35" text-anchor="end" font-family="ui-monospace,monospace" font-size="14" fill="#ffb52e">pontualidade 66/100 (C)</text>
+<text x="24" y="84" font-family="ui-monospace,monospace" font-size="12" fill="#4a4232">exemplo embutido · 5 migrações · 2 erros · 3 avisos · 2 observações</text>
+<rect x="40.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="66.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="92.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="118.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="144.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="170.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="196.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="222.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="248.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="274.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="300.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="326.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="352.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="378.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="404.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="430.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="456.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="482.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="508.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="534.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="560.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="586.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="612.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="638.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="664.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="690.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="716.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="742.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<rect x="768.0" y="137" width="7" height="26" fill="#8a6f4d"/>
+<line x1="30" y1="143" x2="790" y2="143" stroke="#3c4043" stroke-width="3"/>
+<line x1="30" y1="157" x2="790" y2="157" stroke="#3c4043" stroke-width="3"/>
+<circle cx="70.0" cy="150" r="13" fill="#fffdf4" stroke="#2e7d4f" stroke-width="4"/>
+<text x="70.0" y="154" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="bold" fill="#26302a">01</text>
+<text x="70.0" y="116" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#26302a">cria usuarios</text><text x="70.0" y="130" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9.5" fill="#2e7d4f">NO HORÁRIO</text>
+<circle cx="206.0" cy="150" r="13" fill="#fffdf4" stroke="#7a8b99" stroke-width="4"/>
+<text x="206.0" y="154" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="bold" fill="#26302a">02</text>
+<text x="206.0" y="116" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#26302a">cria pedidos</text><text x="206.0" y="130" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9.5" fill="#7a8b99">OBSERVAÇÃO</text>
+<circle cx="342.0" cy="150" r="13" fill="#fffdf4" stroke="#7a8b99" stroke-width="4"/>
+<text x="342.0" y="154" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="bold" fill="#26302a">03</text>
+<text x="342.0" y="116" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#26302a">adiciona email</text><text x="342.0" y="130" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9.5" fill="#7a8b99">OBSERVAÇÃO</text>
+<g stroke="#b23a2e" stroke-width="4" stroke-linecap="round"><line x1="467.0" y1="134" x2="489.0" y2="166"/><line x1="467.0" y1="166" x2="489.0" y2="134"/></g>
+<text x="478.0" y="194" text-anchor="middle" font-family="ui-monospace,monospace" font-size="12" fill="#b23a2e">0004</text><text x="478.0" y="210" text-anchor="middle" font-family="ui-monospace,monospace" font-size="10" fill="#b23a2e">lacuna</text>
+<path d="M 568.0 150 Q 606.0 184 648.0 202" fill="none" stroke="#b23a2e" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="614.0" cy="202" r="13" fill="#fffdf4" stroke="#b23a2e" stroke-width="4"/>
+<text x="614.0" y="206" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="bold" fill="#26302a">05</text>
+<text x="614.0" y="116" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#26302a">limpa sessoes</text><text x="614.0" y="130" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9.5" fill="#b23a2e">DESVIO</text>
+<text x="614.0" y="232" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9.5" fill="#c47b12">sem retorno</text>
+<path d="M 704.0 150 Q 742.0 184 784.0 202" fill="none" stroke="#c47b12" stroke-width="3" stroke-dasharray="6 4"/>
+<circle cx="750.0" cy="202" r="13" fill="#fffdf4" stroke="#c47b12" stroke-width="4"/>
+<text x="750.0" y="206" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" font-weight="bold" fill="#26302a">6</text>
+<text x="750.0" y="116" text-anchor="middle" font-family="ui-monospace,monospace" font-size="11" fill="#26302a">cria indices</text><text x="750.0" y="130" text-anchor="middle" font-family="ui-monospace,monospace" font-size="9.5" fill="#c47b12">ATRASADO</text>
+<text x="24" y="292" font-family="ui-monospace,monospace" font-size="11" fill="#4a4232">Nenhuma migração fora do trilho. Nenhum SQL é executado: o Trilho só lê o texto.</text>
+</svg>

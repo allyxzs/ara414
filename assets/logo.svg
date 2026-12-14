@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="200" viewBox="0 0 640 200" role="img" aria-label="ARA 414 — Trilho">
+  <rect width="640" height="200" rx="14" fill="#1d3b2a"/>
+  <rect x="10" y="10" width="620" height="180" rx="9" fill="none" stroke="#f4ecd8" stroke-width="3"/>
+  <!-- trilhos convergindo -->
+  <g stroke="#c9ced4" stroke-width="5" stroke-linecap="round">
+    <line x1="52" y1="168" x2="118" y2="86"/>
+    <line x1="118" y1="168" x2="138" y2="86"/>
+  </g>
+  <g stroke="#8a6f4d" stroke-width="6" stroke-linecap="round">
+    <line x1="56" y1="158" x2="122" y2="158"/>
+    <line x1="70" y1="134" x2="126" y2="134"/>
+    <line x1="84" y1="112" x2="130" y2="112"/>
+    <line x1="96" y1="94" x2="133" y2="94"/>
+  </g>
+  <!-- sinal luminoso -->
+  <rect x="146" y="34" width="30" height="76" rx="9" fill="#22262b" stroke="#3c4043" stroke-width="2"/>
+  <circle cx="161" cy="50" r="8" fill="#3a3f45"/>
+  <circle cx="161" cy="72" r="8" fill="#ffb52e"/>
+  <circle cx="161" cy="94" r="8" fill="#3a3f45"/>
+  <rect x="158" y="110" width="6" height="58" fill="#3c4043"/>
+  <!-- placa -->
+  <text x="206" y="92" font-family="Georgia,'Times New Roman',serif" font-size="52" font-weight="700" letter-spacing="3" fill="#f4ecd8">ARA <tspan fill="#ffb52e">414</tspan></text>
+  <text x="208" y="132" font-family="Georgia,'Times New Roman',serif" font-size="34" letter-spacing="10" fill="#f4ecd8">TRILHO</text>
+  <text x="209" y="162" font-family="Georgia,'Times New Roman',serif" font-size="16" font-style="italic" fill="#cfe0cb">Nenhuma migração fora do trilho.</text>
+</svg>
